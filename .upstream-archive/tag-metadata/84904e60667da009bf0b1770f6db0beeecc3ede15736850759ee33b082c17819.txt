@@ -1,0 +1,6 @@
+Original tag name: lichii-tester
+Original tag object: 9bcfae2985bc30bda37ea460688d19048ba37591
+Original target commit: 9bcfae2985bc30bda37ea460688d19048ba37591
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
