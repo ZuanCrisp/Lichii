@@ -1,0 +1,6 @@
+Original tag name: build-453
+Original tag object: cc2c59228adaf0159b4e2c9dc391b0cda01b8f9a
+Original target commit: cc2c59228adaf0159b4e2c9dc391b0cda01b8f9a
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
