@@ -1,0 +1,6 @@
+Original tag name: build-457
+Original tag object: de70d31c8a442da764fee678c0035e8ae9777206
+Original target commit: de70d31c8a442da764fee678c0035e8ae9777206
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
