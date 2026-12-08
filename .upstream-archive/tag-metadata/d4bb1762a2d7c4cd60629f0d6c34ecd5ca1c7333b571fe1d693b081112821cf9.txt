@@ -1,0 +1,6 @@
+Original tag name: build-595
+Original tag object: 12d3d766b5da4d87c35bbfa6bf8d7c93319a1c01
+Original target commit: 12d3d766b5da4d87c35bbfa6bf8d7c93319a1c01
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
