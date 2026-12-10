@@ -1,0 +1,6 @@
+Original tag name: build-650
+Original tag object: 4c0e80cc9aa08c643a92ddb6eb5ec3df748049df
+Original target commit: 4c0e80cc9aa08c643a92ddb6eb5ec3df748049df
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
