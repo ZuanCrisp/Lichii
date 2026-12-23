@@ -1,0 +1,6 @@
+Original tag name: build-753
+Original tag object: 66ed6451243934f592aeceb12921a0abed0a7f16
+Original target commit: 66ed6451243934f592aeceb12921a0abed0a7f16
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
