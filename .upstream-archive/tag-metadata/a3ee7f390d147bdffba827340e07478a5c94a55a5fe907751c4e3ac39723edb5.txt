@@ -1,0 +1,6 @@
+Original tag name: build-861
+Original tag object: a573d12a30a4e3f0cd5746f30ffe47c7fd1811ac
+Original target commit: a573d12a30a4e3f0cd5746f30ffe47c7fd1811ac
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
