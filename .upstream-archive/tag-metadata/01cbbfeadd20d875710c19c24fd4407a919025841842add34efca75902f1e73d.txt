@@ -1,0 +1,6 @@
+Original tag name: lobby-test-b4685976
+Original tag object: b4685976307e71d93046adc96d3d754758bafc91
+Original target commit: b4685976307e71d93046adc96d3d754758bafc91
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
