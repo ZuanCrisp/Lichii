@@ -1,0 +1,6 @@
+Original tag name: moltenvk-1.4.1-ryujinx-spirvcross-95fe5ad4-r7c7331a2
+Original tag object: a4f2b6a3cf02fd04a9eb0c159c1bcc164fc67eae
+Original target commit: a4f2b6a3cf02fd04a9eb0c159c1bcc164fc67eae
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
