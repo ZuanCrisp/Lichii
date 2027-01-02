@@ -1,0 +1,6 @@
+Original tag name: nightly
+Original tag object: 77433729f3148fc3ae0d5c667544f6cbe8151097
+Original target commit: 77433729f3148fc3ae0d5c667544f6cbe8151097
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
