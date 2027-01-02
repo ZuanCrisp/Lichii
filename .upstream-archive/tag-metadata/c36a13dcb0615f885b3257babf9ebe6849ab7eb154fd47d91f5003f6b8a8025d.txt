@@ -1,0 +1,6 @@
+Original tag name: lobby-test-fb301700
+Original tag object: fb301700f86cd74a1574229826f4c203cda01c6e
+Original target commit: fb301700f86cd74a1574229826f4c203cda01c6e
+Original object type: commit
+
+Lightweight tag; the original target commit is recorded above.
